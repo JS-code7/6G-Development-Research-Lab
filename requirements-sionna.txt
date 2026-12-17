@@ -1,0 +1,5 @@
+# Optional research environment. Review the current official Sionna installation guide first.
+# Sionna PHY/SYS currently require Python 3.11+ and PyTorch 2.9+ per the Sionna 2.2 README.
+# GPU/CUDA drivers and Sionna RT system dependencies must match the local environment.
+torch
+sionna
